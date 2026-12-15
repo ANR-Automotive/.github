@@ -14,6 +14,6 @@ Family-owned independent auto repair shop serving **Sauk Rapids, St. Cloud, Wait
 - **Flat Labor Rate:** $130/hr transparent labor ([Full Pricing](https://anrautomotivemn.com/pricing))
 - **Bring Your Own Parts (BYOP):** Welcome on most repairs, pay labor only
 - **Diagnostics:** $130 standard diagnostic ($50 credited toward repair), $170 extended diagnostic
-- **Free 15-Minute Inspection:** General or pre-purchase safety check ($0)
+- **Inspection:** $40 general or pre-purchase inspection, credited toward repairs on that vehicle within 30 days
 - **Core Services:** Brakes, check engine light diagnostics, synthetic oil changes, struts/shocks/suspension, tires (mount & balance), automotive electrical, A/C & heating, engine & timing belt work, commercial fleet service, and local tow-in to our shop
 - **Bilingual Service:** Full English & Spanish (*Se habla espanol*) counter and shop support
